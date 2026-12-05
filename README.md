@@ -1,5 +1,9 @@
 # Kagami Desktop
 
+> [!NOTE]
+> 本项目是解决 Codex 不支持 Windows 10 的屏幕截图 API 的问题而开发的。  
+> 但我升级到了 Windows 11，且本项目的使用流程过于繁杂，因此停止维护此项目。
+
 > **鏡 (Kagami)** — 日语"镜子"之意。为 AI Agent 提供看清 Windows 桌面的眼睛，和与之交互的手指。
 
 Kagami Desktop 是一个 Windows 原生 CLI 工具，让 AI Agent 可以**观察**（截图 + UI 控件树）和**操作**（点击、输入、语义交互）桌面窗口。通过子进程调用，结构化 JSON 输入输出，不内嵌 AI 逻辑。
